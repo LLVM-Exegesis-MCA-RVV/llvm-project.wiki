@@ -50,7 +50,7 @@ The error means that the system doesn't see GCC cross-compiler from x86 to RISC-
 1. Somehow install cross-compiler GCC in your system: set it in your `$PATH`, OR
 2. [Download](https://syntacore.com/tools/development-tools) or build GCC cross-compiler from x86 to RISC-V and pass two options for clang:
   * `--gcc-toolchain=<path to GCC folder>`, and
-  * `--sysroot=<path ot GCC folder>/sysroot`
+  * `--sysroot=<path to GCC folder>/sysroot`
 
   So your build command will look like: `./build/bin/clang++ --target=riscv64-unknown-linux --gcc-toolchain=/home/<gcc path>/ --sysroot=<gcc path>/sysroot/ ./test.cpp`
 
