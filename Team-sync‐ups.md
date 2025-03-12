@@ -1,3 +1,11 @@
 
 `12-mar-25` (Syntacore):
-- 123
+- More interactions with green team
+- performance tools (llvm-based):
+  - llvm-mca: code analysis (any random code snippet)
+  - llvm-exegesis: hardware analysis
+- We need to try to union them in some sort
+- Exegesis doesn't use LLVM's SchedModel as full as possible. Initial RVV is supported
+- Traditional LLVM's SchedModel doesn't suite RVV well: we need to widen it (e.g. functional units number)
+- MCA RVV: no rvv at all
+- Decomp: mca rvv , schedmodel for exegesis , widening schedmodel for RVV, bring-up (saturn-vectors, real hardware)
