@@ -1,10 +1,7 @@
 This document briefly describes issues that may occur during LLVM/Clang development for RISC-V target.
 
 ## Building binary for RISC-V
-To build a binary for RISC-V with linux using Clang, you need to pass it the option `--target=riscv64-unknown-linux`. If after that you see erros, see [this](#missing-headers) section.
-
-## Which generator to use
-Usually we use Ninja for speed and faster incremental rebuilds.
+To build a binary for RISC-V with linux using Clang, you need to pass it the option `--target=riscv64-unknown-linux`. If after that you see errors, see [this](#missing-headers) section.
 
 ## Debugging Clang
 Basic pipeline is:
@@ -37,6 +34,9 @@ Useful links:
 - [LLVM Debugging tips and tricks](https://bholt.org/posts/llvm-debugging.html)
 
 ## LLVM compilation
+
+### Which generator to use
+Usually we use Ninja for speed and faster incremental rebuilds.
 
 ### Missing headers
 One may encounter error for standard library headers missing when cross-compiling:
