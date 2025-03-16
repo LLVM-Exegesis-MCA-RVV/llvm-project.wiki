@@ -1,3 +1,12 @@
+`16-mar-25` (Exegesis):
+- Three patches for RVV for Exegesis:
+  - Initial support (merged): https://github.com/e1turin/llvm-project
+  - Improvements (opened, no activity): https://github.com/llvm/llvm-project/pull/114149
+  - Winter school (not finished): https://github.com/e1turin/llvm-project/pull/1
+- We need to understand what was already done: so a to-do is to check which instructions are currently supported
+- A good path would be to track what's going on in current implementation for some know-to-work instruction (like `vmul`)
+- CI will wait (a month approximately)
+
 `16-mar-25` (MCA):
 - Read: https://habr.com/ru/articles/474460/
 - grep how MCA uses SchedModel (I guess we should not change any interfaces)
