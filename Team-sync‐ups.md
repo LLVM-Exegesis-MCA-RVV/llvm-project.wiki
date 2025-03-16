@@ -4,7 +4,7 @@
 - scalable vectorization in other CPUs in LLVM: What's number of microops?
 - take a look at MCA for SiFive CPUs
 - Need to add FU count in a sched model
-- (RISCVSchedSiFiveP400.td)[https://github.com/llvm/llvm-project/blob/main/llvm/lib/Target/RISCV/RISCVSchedSiFiveP400.td] for reference
+- [RISCVSchedSiFiveP400.td](https://github.com/llvm/llvm-project/blob/main/llvm/lib/Target/RISCV/RISCVSchedSiFiveP400.td) for reference
   - Try to feed to MCA, how it handles RVV
 
 
