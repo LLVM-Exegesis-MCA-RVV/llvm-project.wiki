@@ -41,7 +41,15 @@ Useful links:
 ## LLVM compilation
 
 ### Which generator to use
-Usually we use Ninja for speed and faster incremental rebuilds.
+Usually we use Ninja for speed and faster incremental rebuilds. For example:
+
+```
+cmake -S llvm -G Ninja -B build/Release \
+        -DCMAKE_BUILD_TYPE=Release \
+        -DLLVM_ENABLE_PROJECTS=clang \
+
+cmake --build build/Release -j$(nproc)
+```
 
 ### Missing headers
 One may encounter error for standard library headers missing when cross-compiling:
