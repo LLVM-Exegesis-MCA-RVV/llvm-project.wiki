@@ -1,3 +1,14 @@
+`22-mar-25` (Exegesis):
+- Article about RVV: https://fprox.substack.com/p/risc-v-vector-extension-in-a-nutshell-part-1
+- Patch from SiFive:
+  - Problem is: same instructions produce different results based on `vsetvl`
+  - Current solution is:
+    - Generate all possible vector unit programming cases in snippets for benchmarking using multiple passes:
+      - RISCVInsertVSETVIPass
+      - RISCVInsertWriteVXRMPass
+      - Post-processing pass
+    - Patch introduced opcodes in `MCInstr`
+
 `16-mar-25` (Exegesis):
 - Three patches for RVV for Exegesis:
   - Initial support (merged): https://github.com/e1turin/llvm-project
