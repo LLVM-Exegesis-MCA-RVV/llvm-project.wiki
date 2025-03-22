@@ -8,7 +8,8 @@
       - RISCVInsertWriteVXRMPass
       - Post-processing pass
     - Patch introduced opcodes in `MCInstr`
-- 
+- Dmitry Zubakhin will check some "unsupported" instructions
+- Arseny will reach out to one of Winter School curators to ask what was done
 
 `16-mar-25` (Exegesis):
 - Three patches for RVV for Exegesis:
