@@ -3,6 +3,11 @@ This document briefly describes issues that may occur during LLVM/Clang developm
 ## Building binary for RISC-V
 To build a binary for RISC-V with linux using Clang, you need to pass it the option `--target=riscv64-unknown-linux`. If after that you see errors, see [this](#missing-headers) section.
 
+## Running LLVM-MCA
+Please refer to [this](https://llvm.org/docs/CommandGuide/llvm-mca.html) document. For example:
+
+`./build/Release/bin/clang --target=riscv32-unknown-linux ./test.c -O2 --gcc-toolchain=/root/Tools/sc-dt/sc-devtoolkit/riscv-gcc/ --sysroot=/root/Tools/sc-dt/sc-devtoolkit/riscv-gcc/sysroot -mcpu=syntacore-scr1-max -S -o - | ./build/Release/bin/llvm-mca -march=riscv32 -mcpu=syntacore-scr1-max`
+
 ## Debugging Clang
 Basic pipeline is:
 - [GDB > 10](https://discourse.llvm.org/t/debug-dwarf-generated-incomplete-in-some-case/63807/2)
