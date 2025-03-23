@@ -1,3 +1,12 @@
+`23-mar-25` (MCA):
+- Some info on Sched Models: https://github.com/LLVM-Exegesis-MCA-RVV/llvm-project/issues/2
+- Denis is looking for the whole MCA single instruction pipeline
+  - Looks like TableGen-generated code can call some C++ code? Curious
+- Next steps are:
+  - Try to understand how uOps can help us with vector instructions in particular (ask Anton)
+  - Understand how a single instruction is processed
+  - Next, try to connect our approach with resource division on pipeline stages with some simple instruction
+
 `22-mar-25` (Exegesis):
 - Article about RVV: https://fprox.substack.com/p/risc-v-vector-extension-in-a-nutshell-part-1
 - Patch from SiFive:
