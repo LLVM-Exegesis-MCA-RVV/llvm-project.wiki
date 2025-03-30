@@ -1,3 +1,10 @@
+`30-mar-25`:
+- MCA: 
+  - How MCA interacts with TableGen interfaces
+  - What was done for SchedModel widening
+- Exegesis:
+  - [Current status](https://github.com/LLVM-Exegesis-MCA-RVV/llvm-project/issues/1)
+
 `28-mar-25` (ITMO):
 - Transferred context to ITMO curator
 - We should think about doing one project at a time (Exegesis or MCA), not two tools simultaneously
