@@ -1,9 +1,11 @@
 `30-mar-25`:
 - MCA: 
-  - How MCA interacts with TableGen interfaces
-  - What was done for SchedModel widening
+  - MCA mostly interacts with common LLVM classes, not TableGen directly
+  - The only suitable exception is `RISCVCustomBehaviour`, it should be possible to extract there (see the `opcodeHasEEWAndEMULInfo` as an example)
+  - SchedModel widening: added custom class for MOP resources occupied by every vector instruction. The subtargets can then define them accordingly
 - Exegesis:
-  - [Current status](https://github.com/LLVM-Exegesis-MCA-RVV/llvm-project/issues/1)
+  - Sergey and Dmitry Sokolov will take the [patch](https://github.com/llvm/llvm-project/pull/114149) and try to apply it to current main branch
+  - Dmitry Zubakhin will investigate current snippets generation for different instructions
 
 `28-mar-25` (ITMO):
 - Transferred context to ITMO curator
