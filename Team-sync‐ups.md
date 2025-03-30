@@ -16,9 +16,11 @@
 - The job which should be done for MCA tool is not the one we thought:
   - We need to emulate MOPs as they are in Kanata:
 
-![](https://github.com/user-attachments/assets/55077442-bbf7-40d6-ac9c-2741397093bf)
+ ![](https://github.com/user-attachments/assets/55077442-bbf7-40d6-ac9c-2741397093bf) 
 
   One instruction corresponds to LMUL MOPs, who essentially are just LMUL completely similar instructions one-by-one
+
+  
 - The interactions with the Green team are close...
 
 
