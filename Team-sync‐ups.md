@@ -2,6 +2,9 @@
 - Transferred context to ITMO curator
 - We should think about doing one project at a time (Exegesis or MCA), not two tools simultaneously
 
+`26-mar-25` (Syntacore):
+- TODO
+
 `23-mar-25` (MCA):
 - Some info on Sched Models: https://github.com/LLVM-Exegesis-MCA-RVV/llvm-project/issues/2
 - Denis is looking for the whole MCA single instruction pipeline
