@@ -12,7 +12,15 @@
 - We should think about doing one project at a time (Exegesis or MCA), not two tools simultaneously
 
 `26-mar-25` (Syntacore):
-- TODO
+- The working plan and decomposition for LLVM-Exegesis is fine
+- The job which should be done for MCA tool is not the one we thought:
+  - We need to emulate MOPs as they are in Kanata:
+
+![](https://github.com/user-attachments/assets/55077442-bbf7-40d6-ac9c-2741397093bf)
+
+  One instruction corresponds to LMUL MOPs, who essentially are just LMUL completely similar instructions one-by-one
+- The interactions with the Green team are close...
+
 
 `23-mar-25` (MCA):
 - Some info on Sched Models: https://github.com/LLVM-Exegesis-MCA-RVV/llvm-project/issues/2
