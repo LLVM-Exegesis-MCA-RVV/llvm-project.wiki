@@ -1,3 +1,18 @@
+`06-mar-25`:
+- ITMO sprint took place:
+  - The picture from the Syntacore presentation should be added to the one for ITMO
+  - The Exegesis tasks should be clarified a bit IMO (what is the open-source patch exactly?)
+- MCA:
+  - The proposal for SchedModel widening was written. The main idea was to add additional resources for vector instructions' MOPs. For the feedback see below.
+  - The MCA doesn't go to TableGen at all. The codegen feeds it with the `MCInst`s. So basically the proposal in its current state is not applicable.
+  - The MCA is able to replace one instruction with the other: once it gets `MCInst` from codegen, it creates `MCAInst` based on it. For RVV it creates proper version of instruction, based on the LMUL
+  - Current plan is the following:
+    - To understand how the instructions are chosen
+    - To teach MCA to create multiple `MCAInst`s based on LMUL
+    - To support it inside SchedModel (fix numbers in subtargets a bit)
+- Exegesis:
+  - Sergey and Dmitry Sokolov started to apply the patch to our current `main`
+
 `30-mar-25`:
 - MCA: 
   - MCA mostly interacts with common LLVM classes, not TableGen directly
