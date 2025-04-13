@@ -1,4 +1,7 @@
-`06-mar-25`:
+`13-apr-25`: 
+- We need to add meeting with Syntacore to our calendar
+
+`06-apr-25`:
 - ITMO sprint took place:
   - The picture from the Syntacore presentation should be added to the one for ITMO
   - The Exegesis tasks should be clarified a bit IMO (what is the open-source patch exactly?)
