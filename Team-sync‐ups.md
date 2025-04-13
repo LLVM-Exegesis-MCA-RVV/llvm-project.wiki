@@ -1,5 +1,23 @@
 `13-apr-25`: 
 - We need to add meeting with Syntacore to our calendar
+- Exegesis:
+  - It is possible to use the following algorithm to validate Exegesis-generated code snippets:
+    1. Get the exact tested code snippet (or don't cut anything and just jump to the code tested right away. It may be quite slower though)
+    2. QEMU + debugger / Use emulator from the Green team
+  - Here's the [branch](https://github.com/LLVM-Exegesis-MCA-RVV/llvm-project/tree/exegesis-merge) for applying SiFive's patch to our main
+  - We should consider resolving the issues from the [original MR](https://github.com/llvm/llvm-project/pull/114149)
+    - Not before we resolve all the conflicts
+- MCA:
+  - It is possibly to copy instructions using the `Region` instead of MCAInst builder
+  - Branch with prototype: 
+  - [Comment](https://github.com/LLVM-Exegesis-MCA-RVV/llvm-project/issues/4) with further plans for Denis
+  - We should take a look at how `MCInst`s are initialized in terms of FU count: it doesn't have such a field, while from a SchedModel we should be able to tell the FU count. `MCAInst`s also have this field
+  - We should investigate on disabling `RISCVCustomBehaviour`: what happens with the numbers when the original instructions are used, not their Pseudo-... versions
+
+`09-apr-25` (Syntacore + ITMO):
+- Transferred current context with LLVM-MCA
+- The green team are on their way for bring-up'ing the simulator itself, so soon we can come to them and try some of our Exegesis-generated snippets
+- Good input for Exegesis-generated code snippets validation is that we can use simulator from the Green team
 
 `06-apr-25`:
 - ITMO sprint took place:
