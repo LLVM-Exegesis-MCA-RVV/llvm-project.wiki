@@ -1,4 +1,13 @@
-`13-apr-25`: 
+`16-apr-25` (Syntacore):
+- Exegesis:
+  - We should start with running instructions with different opcodes, not validating them right away. For this purpose use emulator from the Green team
+  - For now no conflicts applying SiFive patch on current `main`
+- MCA:
+  - Decided to try to add a separate "vector" pipeline
+  - We're on our way to implementing custom pseudo instruction
+  - For the purpose of adding FU count parameter we can try to add a RISC-V version of `postProcessInstruction`
+
+`13-apr-25`:
 - We need to add meeting with Syntacore to our calendar
 - Exegesis:
   - It is possible to use the following algorithm to validate Exegesis-generated code snippets:
