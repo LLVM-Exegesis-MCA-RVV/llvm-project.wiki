@@ -4,7 +4,6 @@
   - It is possible to get the output from the binary
 - We probably can share resources with the Green team? We'll discuss this once they bring up everything
 - Merging SiFive patch is on the final stage. We also need to apply [this](https://github.com/LLVM-Exegesis-MCA-RVV/llvm-project/issues/1#issuecomment-2835700034) patch for `libpfm` for Exegesis to link properly
-- MCA
 
 `23-apr-25` (Syntacore & ITMO):
 - MCA:
