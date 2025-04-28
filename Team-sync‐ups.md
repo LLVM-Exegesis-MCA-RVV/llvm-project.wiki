@@ -1,3 +1,29 @@
+`28-apr-25`:
+- The Green team only have Chipyard bring-upped (not Ara/Saturn)
+  - We know how to run it, however, the artifacts purpose is unknown (probably Konata log?)
+  - It is possible to get the output from the binary
+- We probably can share resources with the Green team? We'll discuss this once they bring up everything
+- Merging SiFive patch is on the final stage. We also need to apply [this](https://github.com/LLVM-Exegesis-MCA-RVV/llvm-project/issues/1#issuecomment-2835700034) patch for `libpfm` for Exegesis to link properly
+- MCA
+
+`23-apr-25` (Syntacore & ITMO):
+- MCA:
+  - Instruction copying (LMUL times) is almost done
+  - Our custom "Vector" pipeline should be implemented. It should have separate from the OoO pipeline units, etc. 
+  - We should think about how to add MOPs info to specific targets (not a mandatory now)
+- Exegesis:
+  - LLVM should be patched additionally for Exegesis with the new patch to run (there are some `libpfm` problems)
+  - There were discovered some conflicts from the SiFive patch
+    - Resolved successfully, at least now
+
+`21-apr-25`:
+- MCA:
+  - Implemented POC with another pipeline
+  - The code is to be cleaned-up & refactored, non-MOP instructions should be filtered
+  - Next up: to add MOPs to all other instructions
+- Exegesis
+  - SiFive patch merge continues
+
 `16-apr-25` (Syntacore):
 - Exegesis:
   - We should start with running instructions with different opcodes, not validating them right away. For this purpose use emulator from the Green team
