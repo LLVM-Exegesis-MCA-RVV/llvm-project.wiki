@@ -1,3 +1,12 @@
+`14-may-25` (Syntacore & ITMO):
+- Exegesis:
+  - We now need to go to the Green team and compare their Konata results on Latency/Throughput with results from Exegesis
+  - They already have automated binary runs, however, for full Konata results they need one more week
+- MCA:
+  - The LMUL should be extracted anyway for `PreProcessRegion`
+  - Instruction multiplication can be merged with the "Vector" pipeline & other things
+  - MOPs number are strictly CPU-specific. For example, for LMUL=8 the MOPNumber can be 4. This means that MOPs work with two registers at a time. So ideally we should have map in TableGen's Table: `MOPNumber[LMUL]=N`. However, this can be reduced to LMUL for now
+
 `11-may-25`:
 - Exegesis:
   - SiFive's patch now works, including some changes in `ProcResourcePressure` measurements
