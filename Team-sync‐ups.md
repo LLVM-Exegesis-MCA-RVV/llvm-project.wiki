@@ -6,6 +6,7 @@
   - The LMUL should be extracted anyway for `PreProcessRegion`
   - Instruction multiplication can be merged with the "Vector" pipeline & other things
   - MOPs number are strictly CPU-specific. For example, for LMUL=8 the MOPNumber can be 4. This means that MOPs work with two registers at a time. So ideally we should have map in TableGen's Table: `MOPNumber[LMUL]=N`. However, this can be reduced to LMUL for now
+- Next meeting will be with the Green team & Syntacore simultaneously: Wednesday 1:00 PM
 
 `11-may-25`:
 - Exegesis:
