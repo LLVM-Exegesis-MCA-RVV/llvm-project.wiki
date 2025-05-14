@@ -1,3 +1,11 @@
+`11-may-25`:
+- Exegesis:
+  - SiFive's patch now works, including some changes in `ProcResourcePressure` measurements
+  - We now need to use it to get Lat/Thpt/FUnum parameters from the Green team emulator
+- MCA:
+  - We have PreProcess region method now, however, it works well for a known constant. Getting LMUL from there can be a problem, so instead we can use information from table
+  - I also need to merge this instruction multiplication patch with the MOP & vector pipeline POC patch
+
 `28-apr-25`:
 - The Green team only have Chipyard bring-upped (not Ara/Saturn)
   - We know how to run it, however, the artifacts purpose is unknown (probably Konata log?)
