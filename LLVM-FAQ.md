@@ -26,7 +26,7 @@ void testPseudoVMERGE_VVM_M1() {
 
   // Special hack, used for ld a0, 0(a0) sequences.
   memcpy(arr, &arr_addr, sizeof(arr_addr));
-  size_t vl = __riscv_vsetvl_e8m1(16); // Required for RVV set up
+  size_t vl = __riscv_vsetvl_e8m1(16); // Required for RVV set up and can be adjusted
   unsigned long start = arch_cycle(), fin;
   foo(arr);
   fin = arch_cycle();
