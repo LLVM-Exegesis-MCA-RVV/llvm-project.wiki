@@ -3,6 +3,52 @@ This document briefly describes issues that may occur during LLVM/Clang developm
 ## Building binary for RISC-V
 To build a binary for RISC-V with linux using Clang, you need to pass it the option `--target=riscv64-unknown-linux`. If after that you see errors, see [this](#missing-headers) section.
 
+## Running LLVM-Exegesis
+*Example for `vmerge` instruction*
+- Generate the benchmark itself using llvm-exegesis: `./build/Release/bin/llvm-exegesis --mode=latency --mtriple=riscv64 --opcode-name=PseudoVMERGE_VVM_M1 --mcpu=sifive-p670 --benchmark-phase=assemble-measured-code --dump-object-to-disk=PseudoVMERGE_VVM_M1.o`
+- Take the following two files:
+
+`wrapper-PseudoVMERGE_VVM_M1.c`:
+```c
+#include <stdio.h>
+#include <string.h>
+
+#include "arch.h"
+// clang-format off
+extern void foo(void *); // PLEASE MIND THE NAME OF THIS FUNCTION
+
+void testPseudoVMERGE_VVM_M1() {
+  // Storage space for generated instructions to read/write to.
+  char arr[128] = {0};
+  char *arr_addr = arr;
+
+  // Special hack, used for ld a0, 0(a0) sequences.
+  memcpy(arr, &arr_addr, sizeof(arr_addr));
+  unsigned long start = arch_cycle(), fin;
+  foo(arr);
+  fin = arch_cycle();
+
+#if defined(DETAILED)
+  printf("start: %lx\n", start);
+  printf("fin: %lx\n", fin);
+#endif
+  printf("PseudoVMERGE_VVM_M1: cycles elapsed: %ld\n", fin - start);
+}
+// clang-format on
+```
+
+`common1.c`:
+```c
+extern void testPseudoVMERGE_VVM_M1();
+
+int main() {
+  testPseudoVMERGE_VVM_M1();
+}
+```
+
+- Next, compile the binary: `clang -I <paths containing arch.h and some other required headers> --target=riscv64-unknown-elf -march=rv64gcv_zicsr -mabi=lp64 common1.c PseudoVMERGE_VVM_M1.o wrapper-PseudoVMERGE_VVM_M1.c -o benchmark-VMERGE.elf`
+  - If no function `foo` was found in `PseudoVMERGE_VVM_M1.o`, disassemble it (using the `llvm-objdump` for example), and rename the function called in `wrapper-PseudoVMERGE_VVM_M1.c` accordingly
+
 ## Running LLVM-MCA
 Please refer to [this](https://llvm.org/docs/CommandGuide/llvm-mca.html) document. For example:
 
