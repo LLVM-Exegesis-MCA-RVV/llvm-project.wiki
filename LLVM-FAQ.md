@@ -13,6 +13,8 @@ To build a binary for RISC-V with linux using Clang, you need to pass it the opt
 ```c
 #include <stdio.h>
 #include <string.h>
+#include <stddef.h>
+#include <riscv_vector.h>
 
 #include "arch.h"
 extern void foo(void *); // PLEASE MIND THE NAME OF THIS FUNCTION
@@ -24,6 +26,7 @@ void testPseudoVMERGE_VVM_M1() {
 
   // Special hack, used for ld a0, 0(a0) sequences.
   memcpy(arr, &arr_addr, sizeof(arr_addr));
+  size_t vl = __riscv_vsetvl_e8m1(16); // Required for RVV set up
   unsigned long start = arch_cycle(), fin;
   foo(arr);
   fin = arch_cycle();
@@ -45,7 +48,7 @@ int main() {
 }
 ```
 
-- Next, compile the binary: `clang -I <paths containing arch.h and some other required headers> --target=riscv64-unknown-elf -march=rv64gcv_zicsr -mabi=lp64 common1.c PseudoVMERGE_VVM_M1.o wrapper-PseudoVMERGE_VVM_M1.c -o benchmark-VMERGE.elf`
+- Next, compile the binary: `clang -I <paths containing arch.h and some other required headers> --target=riscv64-unknown-elf -march=rv64gcv -mabi=lp64 common1.c PseudoVMERGE_VVM_M1.o wrapper-PseudoVMERGE_VVM_M1.c -o benchmark-VMERGE.elf`
   - If no function `foo` was found in `PseudoVMERGE_VVM_M1.o`, disassemble it (using the `llvm-objdump` for example), and rename the function called in `wrapper-PseudoVMERGE_VVM_M1.c` accordingly
 
 ## Running LLVM-MCA
