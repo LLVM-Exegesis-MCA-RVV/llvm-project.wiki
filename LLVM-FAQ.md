@@ -14,7 +14,6 @@ To build a binary for RISC-V with linux using Clang, you need to pass it the opt
 #include <string.h>
 
 #include "arch.h"
-// clang-format off
 extern void foo(void *); // PLEASE MIND THE NAME OF THIS FUNCTION
 
 void testPseudoVMERGE_VVM_M1() {
@@ -34,7 +33,6 @@ void testPseudoVMERGE_VVM_M1() {
 #endif
   printf("PseudoVMERGE_VVM_M1: cycles elapsed: %ld\n", fin - start);
 }
-// clang-format on
 ```
 
 `common1.c`:
