@@ -1,3 +1,12 @@
+`21-may-25` (Syntacore & ITMO & the Green team):
+- Exegesis:
+  - Generated `vadd` benchmark, need to pass `vmerge` to Green team
+  - Also waiting for the actual Konata log to be created by the Green team simulator
+- MCA:
+  - Prototyped MOP adding for several vector instructions, obtained "Konata log" (`-timeline` option in LLVM-MCA)
+  - Feedback from Syntacore: need to merge instructions + MOPs logs
+  - LLVM Tablegen backend not changed, though the right way is to patch it to automate MOP generation
+
 `14-may-25` (Syntacore & ITMO):
 - Exegesis:
   - We now need to go to the Green team and compare their Konata results on Latency/Throughput with results from Exegesis
