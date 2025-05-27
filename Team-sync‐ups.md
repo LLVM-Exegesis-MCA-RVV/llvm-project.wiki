@@ -8,7 +8,7 @@
 - Exams:
   - 29, 05, ~10 -- Arseny, Dmitry Zubakhin
   - 27, 02, 05 -- Denis
-  - 29, ~10, 16,  -- Sergey
+  - 29, ~10, 16  -- Sergey
   - 27, 05, ~10  -- Dmitry Sokolov
 
 `21-may-25` (Syntacore & ITMO & the Green team):
