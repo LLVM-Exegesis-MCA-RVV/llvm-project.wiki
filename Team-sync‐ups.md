@@ -1,3 +1,10 @@
+`27-may-25`:
+- Exegesis:
+  - CMake for building benchmarks on Simulator
+- MCA:
+  - FU number
+  - MOP number
+
 `21-may-25` (Syntacore & ITMO & the Green team):
 - Exegesis:
   - Generated `vadd` benchmark, need to pass `vmerge` to Green team
