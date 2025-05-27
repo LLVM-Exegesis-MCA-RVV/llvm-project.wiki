@@ -3,7 +3,7 @@
   - CMake for building benchmarks on Simulator
 - MCA:
   - FU number
-  - MOP number
+  - MOPs 
 
 `21-may-25` (Syntacore & ITMO & the Green team):
 - Exegesis:
