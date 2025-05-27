@@ -3,7 +3,12 @@
   - CMake for building benchmarks on Simulator
 - MCA:
   - FU number
-  - MOPs 
+  - MOPs
+- Exams:
+  - 29, 05, ~10 -- Arseny, Dmitry Z
+  - 27, 02, 05 -- Denis
+  - 29, ~10, 16,  -- Sergey
+  - 27, 05, ~10  -- Dmitry S
 
 `21-may-25` (Syntacore & ITMO & the Green team):
 - Exegesis:
