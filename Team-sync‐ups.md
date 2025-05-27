@@ -1,14 +1,15 @@
 `27-may-25`:
 - Exegesis:
-  - CMake for building benchmarks on Simulator
+  - CMake for building benchmarks on Simulator ([ticket](https://github.com/LLVM-Exegesis-MCA-RVV/llvm-project/issues/6))
+  - Waiting for the Green team to implement Konata outputting
 - MCA:
-  - FU number
-  - MOPs
+  - FU number ticket: https://github.com/LLVM-Exegesis-MCA-RVV/llvm-project/issues/7
+  - Need to widen the support for MOPs (in [this](https://github.com/LLVM-Exegesis-MCA-RVV/llvm-project/issues/2) ticket)
 - Exams:
-  - 29, 05, ~10 -- Arseny, Dmitry Z
+  - 29, 05, ~10 -- Arseny, Dmitry Zubakhin
   - 27, 02, 05 -- Denis
   - 29, ~10, 16,  -- Sergey
-  - 27, 05, ~10  -- Dmitry S
+  - 27, 05, ~10  -- Dmitry Sokolov
 
 `21-may-25` (Syntacore & ITMO & the Green team):
 - Exegesis:
