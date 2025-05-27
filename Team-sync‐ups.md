@@ -3,7 +3,7 @@
   - CMake for building benchmarks on Simulator ([ticket](https://github.com/LLVM-Exegesis-MCA-RVV/llvm-project/issues/6))
   - Waiting for the Green team to implement Konata outputting
 - MCA:
-  - FU number ticket: https://github.com/LLVM-Exegesis-MCA-RVV/llvm-project/issues/7
+  - FU number [ticket](https://github.com/LLVM-Exegesis-MCA-RVV/llvm-project/issues/7)
   - Need to widen the support for MOPs (in [this](https://github.com/LLVM-Exegesis-MCA-RVV/llvm-project/issues/2) ticket)
 - Exams:
   - 29, 05, ~10 -- Arseny, Dmitry Zubakhin
