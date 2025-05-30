@@ -5,8 +5,9 @@ To build a binary for RISC-V with linux using Clang, you need to pass it the opt
 
 ## Running LLVM-Exegesis
 *Example for `vmerge` instruction*
-- Generate the benchmark itself using llvm-exegesis: `./build/Release/bin/llvm-exegesis --mode=latency --mtriple=riscv64 --opcode-name=PseudoVMERGE_VVM_M1 --mcpu=sifive-p670 --benchmark-phase=assemble-measured-code --dump-object-to-disk=PseudoVMERGE_VVM_M1.o`
-  - *Note*: Usage of `--use-dummy-perf-counters` flag for llvm-exegesis is to be tested
+- Generate the benchmark itself using llvm-exegesis: `./build/Release/bin/llvm-exegesis --mode=latency --mtriple=riscv64 --opcode-name=PseudoVMERGE_VVM_M1 --mcpu=sifive-p670 --benchmark-phase=assemble-measured-code -mattr="+d" --dump-object-to-disk=PseudoVMERGE_VVM_M1.o`
+  - Usage of `--use-dummy-perf-counters` flag for llvm-exegesis is to be tested
+  - One can disable the `-mattr` flag, but then it'll require `-mabi=lp64` flag on the build stage
 - Take the following two files:
 
 `wrapper-PseudoVMERGE_VVM_M1.c`:
