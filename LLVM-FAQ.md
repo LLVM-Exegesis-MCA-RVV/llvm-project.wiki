@@ -49,6 +49,7 @@ int main() {
 ```
 
 - Next, compile the binary: `clang -I <paths containing arch.h and some other required headers> --target=riscv64-unknown-elf -march=rv64gcv -mabi=lp64 common1.c PseudoVMERGE_VVM_M1.o wrapper-PseudoVMERGE_VVM_M1.c -o benchmark-VMERGE.elf`
+  - `arch.h` and supporting files can be found in HAL, for example, in [this](https://syntacore.com/tools/development-tools) toolkit
   - If no function `foo` was found in `PseudoVMERGE_VVM_M1.o`, disassemble it (using the `llvm-objdump` for example), and rename the function called in `wrapper-PseudoVMERGE_VVM_M1.c` accordingly
 
 ## Running LLVM-MCA
