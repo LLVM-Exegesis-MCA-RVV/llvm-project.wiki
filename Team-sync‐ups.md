@@ -1,10 +1,12 @@
 `01-jun-25`:
 - Last sprint `17-jun-25`
 - Next meeting (with the Green team): `04-jun-25`
+- Dmitry Zubakhin will try to build benchmark for the Green team (& will contact them in case of any troubles)
+- Dmitry Sokolov will play with Konata and try https://github.com/shioyadan/Konata
+- Arseny will need to add MOPs (finally!)
 - Exegesis:
-  - Dmitry Zubakhin will try to build benchmark for the Green team (& will contact them in case of any troubles)
-  - Dmitry Sokolov will play with Konata and try https://github.com/shioyadan/Konata
-  - Arseny will need to add MOPs (finally!)
+  - We were able to get Konata from the Green team, see [here](https://github.com/LLVM-Exegesis-MCA-RVV/llvm-project/issues/5#issuecomment-2922942840)
+  - There were some troubles building the binary suitable for the simulator, see [here](https://github.com/LLVM-Exegesis-MCA-RVV/llvm-project/issues/6#issuecomment-2922982573)
 - MCA:
   - No updates for now (until ~5 of june)
 
