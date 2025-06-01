@@ -1,3 +1,13 @@
+`01-jun-25`:
+- Last sprint `17-jun-25`
+- Next meeting (with the Green team): `04-jun-25`
+- Exegesis:
+  - Dmitry Zubakhin will try to build benchmark for the Green team (& will contact them in case of any troubles)
+  - Dmitry Sokolov will play with Konata and try https://github.com/shioyadan/Konata
+  - Arseny will need to add MOPs (finally!)
+- MCA:
+  - No updates for now (until ~5 of june)
+
 `27-may-25`:
 - Exegesis:
   - CMake for building benchmarks on Simulator ([ticket](https://github.com/LLVM-Exegesis-MCA-RVV/llvm-project/issues/6))
@@ -6,10 +16,10 @@
   - FU number [ticket](https://github.com/LLVM-Exegesis-MCA-RVV/llvm-project/issues/7)
   - Need to widen the support for MOPs (in [this](https://github.com/LLVM-Exegesis-MCA-RVV/llvm-project/issues/2) ticket)
 - Exams:
-  - 29, 05, ~10 -- Arseny, Dmitry Zubakhin
+  - 29, 05, 10 -- Arseny, Dmitry Zubakhin
   - 27, 02, 05 -- Denis
-  - 29, ~10, 16  -- Sergey
-  - 27, 05, ~10  -- Dmitry Sokolov
+  - 29, 10, 16  -- Sergey
+  - 27, 05, 10  -- Dmitry Sokolov
 
 `21-may-25` (Syntacore & ITMO & the Green team):
 - Exegesis:
